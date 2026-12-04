@@ -465,3 +465,19 @@ has dedicated intent and viral TikTok demand).
   angel-extension backlog is now EMPTY. Open backfill unchanged: why-manifestation + 55x5 +
   lucky-girl + on-paper + money + love + 999 + 8888 + new-moon + law-of-assumption +
   how-to-manifest-a-job (pt/es/de/fr) = 44 pages.
+- "Best vision board apps" (2026-12-04 round): fourth and final Pillar-D money page —
+  `/guides/best-vision-board-apps.html` in all 7 languages. Chosen because "vision board app
+  (iPhone)" has been a PRIMARY keyword in this file since July 2026 with only the tutorial page
+  targeting it, and the vision-board head term is a listed priority query in every localization
+  language (quadro de visualização / tablero de visión / Visionboard / tableau de visualisation /
+  vision board / visiebord), doubling as the app's own ASO category term. iTunes Search API pull
+  (Dec 4, 2026): no dedicated vision board app above 4,610 US ratings (Perfectly Happy), with
+  Canva at 3.6M as the undedicated giant — the honest "this niche is small" framing that worked
+  on the angel-number roundup transfers directly. Differentiators: Balcetis 2014 attentional-
+  narrowing study (28% closer / 23% faster / less exertion, Motivation and Emotion, verified via
+  PsyPost) as the real mechanism a board can claim; TD Bank Jan 2016 survey (501 owners, 1 in 5
+  used a board at launch, 82% survivor-bias caveat printed) verified via fa-mag.com; process-vs-
+  outcome caution cross-linked to does-manifestation-work rather than re-citing Pham & Taylor.
+  FAQ magnets: free vision board app, board with own photos, do vision boards work, home-screen
+  widget. July 2026 note said "a listicle we can't rank for" — superseded: the localized
+  roundups rank p5-7 where EN listicles stall, and the three sibling roundups are GSC earners.
