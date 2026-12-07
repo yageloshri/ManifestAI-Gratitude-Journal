@@ -4,6 +4,94 @@ Recurring SEO/GEO content agent run log. One entry per publish cycle.
 
 ---
 
+## 2026-12-07 — Pillow Method Manifestation (en + pt/es/de/fr/it/nl)
+
+**Topic:** pillow method manifestation — with the §2.6 topic map, Pillar D, and the named angel-extension
+list all complete (per the 12-01 and 12-04 rounds), this round validated a fresh gap: the pillow method is
+the one widely searched writing ritual with no dedicated page, sitting as an unlinked table row on
+`how-to-manifest-on-paper.html` since 09-24, and it extends the proven writing-intent cluster
+(369 / scripting / 55×5 / on-paper are the GSC earners). SERP validated this run: uniform TikTok-era how-to
+filler (Bustle, YourTango, Sleepopolis, GenTwenty), zero sources.
+
+**URLs published (all 7 languages):**
+- https://www.ai-manifest.com/guides/pillow-method-manifestation.html (en, ~1,740 words)
+- https://www.ai-manifest.com/pt/guides/pillow-method-manifestation.html ("método do travesseiro", você, fada do dente + tooth-on-the-roof aside, /br/ storefront)
+- https://www.ai-manifest.com/es/guides/pillow-method-manifestation.html ("método de la almohada", tú MX, el Ratón Pérez as the folklore lead, /mx/ storefront)
+- https://www.ai-manifest.com/de/guides/pillow-method-manifestation.html ("Kissenmethode", du-Form, Zahnfee honestly flagged as an import, one "Bestellung beim Universum" clause, /de/ storefront)
+- https://www.ai-manifest.com/fr/guides/pillow-method-manifestation.html ("méthode de l'oreiller", tutoiement, la petite souris as the folklore lead, /fr/ storefront)
+- https://www.ai-manifest.com/it/guides/pillow-method-manifestation.html ("metodo del cuscino", feminine first person, «caporali», fatina dei denti / topolino, /it/ storefront)
+- https://www.ai-manifest.com/nl/guides/pillow-method-manifestation.html ("kussenmethode", je-form, NRC single quotes, tandenfee, /nl/ storefront)
+
+**Differentiators (all verified this run):** the lineage nobody on the SERP prints — the pillow method is
+Neville Goddard's sleep teaching (SATS) with a paper prop, and his *Feeling Is the Secret* (1944) sleep
+chapter is quoted verbatim ("Sleep is the door through which the conscious, waking mind passes to be
+creatively joined to the subconscious", via the archive.org full text); the thesis study — Scullin et al.
+2018 (J Exp Psychol: General 147(1):139–146, PMID 29058942, numbers verified via the published table this
+run): 57 healthy adults 18–30, five minutes of bedtime writing under polysomnography, to-do-list writers
+asleep in 15.82 min vs 25.09 for completed-tasks writers (t(55)=2.32, p=.02), with a specificity dose
+effect (~15 min gained for the most detailed writers) — shipped with its caveats (one night, one lab,
+young sleepers, a task list not a wish) and the honest split stated up front: the under-pillow part has
+zero evidence, the write-before-sleep part has polysomnography; the under-pillow folklore seam (tooth
+fairy, Victorian brides sleeping on boxed wedding cake to dream of a spouse) which localizes natively per
+language (Ratón Pérez / petite souris / Zahnfee / fatina dei denti / tandenfee). Practical unit: the
+5-step honest version (one checkable line, folded once, read last, fixed 7–14-night window, daylight
+review). Intent split kept clean: on-paper owns the 7-method comparison; this page owns the single ritual.
+
+**Authenticity checklist (§1.7):** en scanned mechanically — 0 blocklist hits, 0 body em-dashes,
+0 "not X, it's Y" constructions, no banned paragraph openers, 0 body bullet lists, sentence stdev 14.3
+with 15 sentences ≤6 words and 11 ≥30, one three-item parallel construction kept (three others caught
+and rewritten), trim pass applied (lean draft per the standing 444-round precedent). First-person
+anecdote: the October three-week run (specific-line weeks felt quick; the two-night "abundance" control
+kept me awake itemizing; the note laundered inside the pillowcase in week two, rewritten on a receipt).
+Disagreeable stances: "the placement is theater. I'd keep it anyway" and "the best first method for a
+skeptic precisely because it is the laziest one." Each localization written per-language by a dedicated
+agent against its newest register pages; per-language calque scans 0 hits, 0 body em-dashes each,
+FAQ JSON-LD == visible verified per page.
+
+**SEO/GEO checklist (§2.7):** title 47-char core keyword-front-loaded ("Pillow Method Manifestation: How
+to Do It Right"); meta 149 chars; one H1; 6 question H2s answered in their first sentences; definition in
+the first 2 sentences; cited stat with source links (PubMed + Baylor press release) + named expert quotes
+(Goddard verbatim, Scullin verbatim); comparison table (pillow vs 369 vs 55×5 vs scripting); 11 internal
+links in en body+related (on-paper, law-of-assumption, 369 ×2, 55x5, scripting, affirmations ×2, journal ×2,
+does-manifestation-work); backlinks added in all 7 languages from homepage (card 🛏️ + footer) and
+manifestation-affirmations (related), plus en/it/nl from how-to-manifest-on-paper (table-row link + picker
+bullet + related) and law-of-assumption (related). cta-inline before first H2 + cta-box on every page;
+position ct tokens on local storefronts (/br/ /mx/ /de/ /fr/ /it/ /nl/); JSON-LD canonical/untagged;
+Article + BreadcrumbList + FAQPage on all 7, all parse. Independent parent-side verification across all
+7 new pages + 17 backlink files: ALL PASS (canonicals, storefronts, 4 ct positions, cta-inline placement,
+FAQ JSON-LD sync, 0 dead links). Sitemap: 7 new URLs as a full 8-way bidirectional hreflang cluster,
+lastmod 2026-12-07 on all 27 touched entries, 362 entries total, XML validated with ElementTree, 0
+duplicates, every loc resolves, privacy/terms still excluded. robots.txt re-verified open to
+GPTBot/OAI-SearchBot/ClaudeBot/PerplexityBot/Google-Extended and the rest. llms.txt line added; geo-log
+entry appended; keywords.md research note appended.
+
+**Deploy:** no VERCEL_TOKEN in env → Vercel Git integration on push to main (commits 653afca → a4e748e;
+staged commits this run because the session's stop hook requires committing as work lands). IndexNow: 27
+URLs (7 new + 7 homepages + 7 affirmations siblings + 3 on-paper + 3 law-of-assumption) submitted with key
+0e14305ee36247bab36482037254b3ff — API returned HTTP 200. Live check after deploy: all 7 new URLs serve
+HTTP 200 on www.ai-manifest.com.
+
+**Off-site recommendation for Yagel this cycle:** lowest-friction first — docs/geo-outreach/ still holds
+three ready-to-post drafts plus POSTING-GUIDE.md; post one this week. If you would rather ride this
+round's page: the r/lawofattraction and r/NevilleGoddard "pillow method" threads are uniformly "it worked
+for me!!" or "does this work?" with no sources. Answer one with the two-sided take (the under-pillow part
+has never been tested, but bedtime writing has polysomnography data — 15.8 vs 25.1 minutes to fall asleep,
+and specific lines beat vague ones) plus the Goddard-1944 lineage as the hook, linking the guide as the
+longer version with sources. The sleep-science angle is differentiated in those threads and the Goddard
+subreddit will recognize the SATS connection instantly.
+
+**Failed/skipped:** author bio page still pending (org byline "Manifest Guides" kept). GSC sitemap
+submission not attempted (403 scope issue documented 2026-11-12/11-19; needs interactive gcloud auth).
+Site-wide footer sync on older pages still open (the it/nl best-vision-board-apps footers lack the
+on-paper entry — new pages copied the fullest available; candidate for a maintenance cycle).
+
+**Next up:** the standing biggest lever per the localization-first rule remains the pt/es/de/fr backfill
+debt, 11 guides per language (why-manifestation, 55x5, lucky-girl, on-paper, money, love, 999, 8888,
+new-moon, law-of-assumption, how-to-manifest-a-job) = 44 pages where localized versions rank p5-7 vs en
+at p16+. This round adds nothing to the debt (all 7 languages shipped together).
+
+---
+
 ## 2026-12-04 — Best Vision Board Apps (en + pt/es/de/fr/it/nl) — PILLAR D MONEY-PAGE SET COMPLETE
 
 **Topic:** best vision board apps — the fourth and final Pillar-D roundup (manifestation / gratitude-journal / angel-number roundups shipped 2026; the vision-board one did not exist). Chosen because "vision board app (iPhone)" has been a PRIMARY keyword in keywords.md since July with only the tutorial page targeting it, and the vision-board head term is a listed priority query in all six localization languages, doubling as the app's own ASO category. The July 2026 "a listicle we can't rank for" note is superseded by the localized-roundup evidence (p5-7 vs en p16+; three sibling roundups are GSC earners).
