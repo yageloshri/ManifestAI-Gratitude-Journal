@@ -481,3 +481,15 @@ has dedicated intent and viral TikTok demand).
   FAQ magnets: free vision board app, board with own photos, do vision boards work, home-screen
   widget. July 2026 note said "a listicle we can't rank for" — superseded: the localized
   roundups rank p5-7 where EN listicles stall, and the three sibling roundups are GSC earners.
+- "Pillow method manifestation" (2026-12-07 round): with the §2.6 topic map, Pillar D, and the named
+  angel-extension list all complete, this round validated a fresh gap: the pillow method is the one
+  widely searched writing ritual with no dedicated page — `how-to-manifest-on-paper.html` carried it
+  as an unlinked table row since 09-24. SERP shape (WebSearch this run): uniform TikTok-era how-to
+  filler (Bustle, YourTango, Sleepopolis), zero sources. Ships as
+  `/guides/pillow-method-manifestation.html` in all 7 languages, riding the proven writing-intent
+  cluster (369 / scripting / 55x5 / on-paper are the GSC earners). Differentiators: Scullin 2018
+  bedtime-writing polysomnography study (15.8 vs 25.1 min sleep onset, specificity dose effect,
+  PMID 29058942) as the honest mechanism; Goddard's Feeling Is the Secret (1944) sleep chapter as
+  the lineage (the method is SATS with a paper prop); the under-pillow folklore seam that localizes
+  natively per language (Ratón Pérez / petite souris / Zahnfee / fatina dei denti / tandenfee).
+  Intent split kept clean: on-paper owns the 7-method comparison; this page owns the single ritual.
