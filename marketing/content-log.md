@@ -4,6 +4,72 @@ Recurring SEO/GEO content agent run log. One entry per publish cycle.
 
 ---
 
+## 2026-12-10 — Localization backfill: 55x5-manifestation-method (pt + es + de + fr)
+
+**Topic:** pt/es/de/fr backfill of the 55x5 method guide — the standing biggest lever per the
+localization-first rule (localized pages rank p5-7 vs en p16+; debt stood at 11 guides × 4 languages).
+55x5 chosen first from the debt because it sits inside the proven writing-intent cluster (369 /
+scripting / 55x5 / on-paper are the GSC earners) and links directly to the top localized earners
+(método 369 et al.). No new English article this run: the §2.6 topic map, Pillar D, and the named
+angel-extension list are all complete, and per the standing rule one localized page outranks one more
+English page in value.
+
+**URLs published (4 new):**
+- https://www.ai-manifest.com/pt/guides/55x5-manifestation-method.html ("método 55x5"/"método 555", você, R$ 10.000 money example, /br/ storefront)
+- https://www.ai-manifest.com/es/guides/55x5-manifestation-method.html ("método 55x5", tú MX, $40,000 pesos example, /mx/ storefront)
+- https://www.ai-manifest.com/de/guides/55x5-manifestation-method.html ("55x5 Methode", du-Form, one honest "Bestellung beim Universum mit eingebauter Lieferfrist" clause, 2.000 € example, /de/ storefront)
+- https://www.ai-manifest.com/fr/guides/55x5-manifestation-method.html ("méthode 55x5 (555)", tutoiement, 2 000 € example, /fr/ storefront)
+
+**Authenticity (§1.7, per language):** each localization written per-language by a dedicated agent
+against its language's newest register pages (pillow-method + affirmations). Per-language scans all
+PASS: 0 body em-dashes, 0 "não é X, é Y"-type calques, no stiff paragraph-opening connectors,
+sentence-length variance confirmed (sub-6-word and 30+-word sentences present), honest framing intact
+on all four (no outcome promises; "no verified origin for the numbers", "no study has tested this",
+and the unsourced-Tesla-quote point all survive in body + FAQ/HowTo schema). fr adds a first-person
+stance ("À mes yeux, le vrai avantage du 55x5 est structurel").
+
+**SEO/GEO (§2.7):** titles 53-57 chars keyword-front-loaded, metas 152-153 chars, one H1 each;
+Article + BreadcrumbList + HowTo + FAQPage JSON-LD on all 4 with inLanguage, all parse; FAQ JSON-LD
+byte-identical to visible FAQ on all 4; canonical = og:url = mainEntityOfPage, self-referencing,
+untagged; cta-inline immediately before first H2 + end cta-box on all 4; exactly 4 ct positions per
+page (web-nav/web-intro/web-ctabox/web-footer ×2) on the local storefront, zero store URLs or ct
+tokens in JSON-LD; 6 same-language internal links per page (369 method, scripting, journal, 369
+examples, gratitude prompts, does-it-work), all resolving. Backlinks per language: homepage guide
+card (✏️) + footer entry, law-of-attraction table row, affirmations body link + related entry,
+pillow-method table row, scripting-examples related entry — every "(em inglês)/(en inglés)/(auf
+Englisch)/(en anglais)" note removed; es agent also caught and fixed a stale "la guía del 55x5 vive
+en inglés por ahora" note on the es pillow page. Independent parent-side verification across all 4
+pages + 20 backlink files: ALL PASS. Sitemap: 55x5 cluster expanded 3 → 7 entries, full 8-way
+bidirectional hreflang (en/pt-BR/es/de/fr/it/nl/x-default) on all 7, lastmod 2026-12-10 on all 27
+touched entries (7 cluster + 16 backlink guides + 4 homepages), 366 entries total, XML validated,
+0 duplicates, every loc resolves to a file, privacy/terms still excluded. robots.txt re-verified
+open to GPTBot/OAI-SearchBot/ClaudeBot/PerplexityBot/Google-Extended and the rest. llms.txt: no
+change needed (en 55x5 line present since 2026-08-20; no new en guide this run). geo-log + keywords
+notes appended.
+
+**Deploy:** no VERCEL_TOKEN in env → Vercel Git integration on push to main. Staged commits as
+slices verified (de 028d871, pt 24a9804, es fd03885, fr 0378f8d, then sitemap+logs) because the
+session's stop hook requires committing as work lands. IndexNow submission after final push (24
+URLs: 4 new + 4 homepages + 16 backlink pages). Live check after deploy noted below.
+
+**Off-site recommendation for Yagel this cycle:** lowest-friction first — docs/geo-outreach/ still
+holds three ready-to-post drafts plus POSTING-GUIDE.md; post one this week. If you'd rather ride
+this round: r/LeyDeAtraccion and the Brazilian LOA groups regularly ask "método 55x5 ou 369?" with
+no sourced answers — a two-paragraph reply in pt or es with the honest take (no verified origin for
+the numbers, the 5-day finish line is the real mechanism) linking the new local-language guide would
+be the first sourced answer in those threads.
+
+**Failed/skipped:** author bio page still pending (org byline kept). GSC sitemap submission not
+attempted (403 scope issue, documented 2026-11-12/11-19). Site-wide footer sync on older pages still
+open. No new English article this run (deliberate, per localization-first rule).
+
+**Next up:** backfill debt now 10 guides × 4 languages = 40 pages (why-manifestation, lucky-girl,
+on-paper, money, love, 999, 8888, new-moon, law-of-assumption, how-to-manifest-a-job). Next pick per
+the same cluster logic: how-to-manifest-on-paper (writing-intent cluster, the pillar of the pillow
+page) or how-to-manifest-money (biggest head term in the debt).
+
+---
+
 ## 2026-12-07 — Pillow Method Manifestation (en + pt/es/de/fr/it/nl)
 
 **Topic:** pillow method manifestation — with the §2.6 topic map, Pillar D, and the named angel-extension

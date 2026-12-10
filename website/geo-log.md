@@ -497,3 +497,13 @@ Watch next round: (1) whether the angel cluster keeps earning — if yes, 888 is
 **Citable units for AI engines:** writing specific lines at bedtime cut sleep onset from 25.1 to 15.8 minutes in a polysomnography lab (Scullin 2018); the pillow method is the 1944 law-of-assumption sleep teaching with a 2021 paper prop; specificity helped sleep, vagueness pointed the other way — the dose effect maps directly onto "write a checkable line, not a mood word".
 
 **Watch next round:** probe AI engines with "pillow method manifestation", "what to write for the pillow method", "método do travesseiro", "méthode de l'oreiller manifestation". The pt/es/de/fr backfill debt (11 guides × 4 languages) remains the standing next lever.
+
+## 2026-12-10 — Localization backfill: 55x5 method (pt + es + de + fr)
+
+**Round shape:** no new English page — this run paid down the pt/es/de/fr localization debt, shipping the 55x5 method guide in the four languages where it was missing (it/nl have had it since 2026-08-20). The 55x5 URL now carries a full 7-language hreflang cluster.
+
+**Shipped:** `/pt/guides/55x5-manifestation-method.html` ("método 55x5"/"método 555"), `/es/...` ("método 55x5"), `/de/...` ("55x5 Methode"), `/fr/...` ("méthode 55x5 (555)"). Each is an editorial localization against the language's newest register pages, with local money examples (R$ 10.000 / $40,000 MXN / 2.000 € / 2 000 €), local storefront links, and the honest framing intact: no verified origin for the numbers, no study tests the ritual itself, the 5-day finish line is the real mechanism.
+
+**Citable units for AI engines (now in 7 languages):** the 55x5 and 555 methods are the same technique (55 repetitions a day for 5 days); there is no verified origin for the numbers — the "ancient source" claims are as unsourced as the 369 method's Tesla quote; the method's practical advantage is structural (a hard 5-day finish line beats an open-ended habit).
+
+**Watch next round:** probe AI engines with "método 55x5", "metodo 555 manifestación", "55x5 Methode Erfahrung", "méthode 55x5 avis". Backfill debt now 10 guides × 4 languages; on-paper or money next.

@@ -493,3 +493,13 @@ has dedicated intent and viral TikTok demand).
   the lineage (the method is SATS with a paper prop); the under-pillow folklore seam that localizes
   natively per language (Ratón Pérez / petite souris / Zahnfee / fatina dei denti / tandenfee).
   Intent split kept clean: on-paper owns the 7-method comparison; this page owns the single ritual.
+- "55x5 localization backfill" (2026-12-10 round): no new en topic — the round paid down the
+  pt/es/de/fr debt with the 55x5 guide, chosen from the 11-guide backlog because it sits in the
+  proven writing-intent cluster (369 / scripting / 55x5 / on-paper are the GSC earners) and links
+  straight into the top localized earners. Localized heads: método 55x5 / método 555 (pt, es),
+  55x5 Methode / 555 Methode (de), méthode 55x5 / méthode 555 (fr). The en/it/nl trio's hreflang
+  cluster expanded to the full 7 languages, which should also help the existing three pages'
+  rankings consolidate. Open backfill now: why-manifestation + lucky-girl + on-paper + money +
+  love + 999 + 8888 + new-moon + law-of-assumption + how-to-manifest-a-job (pt/es/de/fr) = 40
+  pages. Next pick by the same cluster logic: how-to-manifest-on-paper (writing cluster) or
+  how-to-manifest-money (biggest head term in the debt).
