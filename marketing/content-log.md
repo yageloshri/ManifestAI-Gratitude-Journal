@@ -50,7 +50,7 @@ notes appended.
 **Deploy:** no VERCEL_TOKEN in env → Vercel Git integration on push to main. Staged commits as
 slices verified (de 028d871, pt 24a9804, es fd03885, fr 0378f8d, then sitemap+logs) because the
 session's stop hook requires committing as work lands. IndexNow submission after final push (24
-URLs: 4 new + 4 homepages + 16 backlink pages). Live check after deploy noted below.
+URLs: 4 new + 4 homepages + 16 backlink pages, HTTP 200). Live check after deploy: all 4 new URLs serve HTTP 200 on www.ai-manifest.com and the deployed sitemap carries the 7-entry 55x5 cluster.
 
 **Off-site recommendation for Yagel this cycle:** lowest-friction first — docs/geo-outreach/ still
 holds three ready-to-post drafts plus POSTING-GUIDE.md; post one this week. If you'd rather ride
