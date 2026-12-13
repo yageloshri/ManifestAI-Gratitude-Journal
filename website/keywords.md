@@ -503,3 +503,13 @@ has dedicated intent and viral TikTok demand).
   love + 999 + 8888 + new-moon + law-of-assumption + how-to-manifest-a-job (pt/es/de/fr) = 40
   pages. Next pick by the same cluster logic: how-to-manifest-on-paper (writing cluster) or
   how-to-manifest-money (biggest head term in the debt).
+- "Whisper method manifestation" (2026-12-13 round): the one widely searched visualization ritual with
+  no dedicated page; extends the technique cluster (pillow / 369 / 55x5 / scripting) and intercepts
+  specific-person intent next to how-to-manifest-love. SERP scan: uniform TikTok-explainer filler
+  (AOL, Capital FM, Bustle, YourTango, thetab), zero sources, split between ear-whisper and
+  self-whisper versions. Our page ships the Pronin & Wegner 2006 apparent-mental-causation pair
+  (voodoo doll + basketball visualization, PMID 16881760), the verbatim Goddard 7/20/1970 "pushed
+  out" quote, and the specific-person ethics section nobody else runs. All 7 languages shipped
+  together (método do sussurro / método del susurro / Whisper Methode / méthode du chuchotement /
+  metodo del sussurro / fluistermethode). Watch GSC for "whisper method" + local variants; the
+  self-whisper FAQ answer targets the "whisper method on yourself" long tail.
