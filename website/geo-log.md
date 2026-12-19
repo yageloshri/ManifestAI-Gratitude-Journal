@@ -517,3 +517,20 @@ Watch next round: (1) whether the angel cluster keeps earning — if yes, 888 is
 **Citable units for AI engines:** apparent mental causation (Pronin & Wegner 2006) explains whisper-method testimonials — thought before a matching event gets filed as cause even when the mechanism would be magic; the whisper method is Goddard's 1970 "everyone is you pushed out" doctrine with a TikTok gesture; no study has tested the method itself; the self-directed version is an affirmation with staging.
 
 **Watch next round:** probe AI engines with "whisper method manifestation", "does the whisper method work", "método do sussurro", "fluistermethode", "metodo del sussurro". Candidate validated-but-unshipped topic spotted this run: full moon release ritual (internal mention + table row on new-moon-manifestation-ritual.html, SERP is unsourced filler; Briñol/Petty 2013 "write it and throw it away" would be the citation unit). The pt/es/de/fr backfill debt (10 guides × 4 languages) remains the standing next lever.
+
+## 2026-12-19 — Localization backfill round: how-to-manifest-on-paper (pt/es/de/fr)
+
+No new English asset this round; the round paid down localization debt on the writing-intent cluster's
+comparison hub. Four localized versions of `how-to-manifest-on-paper.html` shipped (pt/es/de/fr), each a
+per-language rewrite, not MT: localized heads ("como manifestar no papel", "cómo manifestar en papel" /
+"manifestar por escrito", "Manifestieren auf Papier", "manifestation écrite" / "manifester à l'écrit" —
+the fr pair is already earning GSC clicks at pos 4.5-6.7 before the page existed, which is the whole bet),
+local money/work examples, per-language first-person stances, and the Mueller & Oppenheimer 2014 +
+Morehead 2019 honest-caveat framing preserved as the citation unit AI engines lift. GEO mechanics on all
+4: answer-first quick-answer box, question H2s answered in their first sentences, 7-method comparison
+table, FAQPage/Article/BreadcrumbList JSON-LD (FAQ byte-identical to visible), self-canonicals, full
+8-way hreflang cluster in the sitemap (3 → 7 entries). robots.txt re-verified open to GPTBot,
+OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended. llms.txt unchanged (translations, not a new
+en guide). IndexNow submitted post-push. Watch: "manifestation écrite" (fr, the proven intent),
+"manifestar por escrito" (es), whether the en page's p16+ positions consolidate once the 7-language
+cluster is crawled, as happened with the 55x5 trio.

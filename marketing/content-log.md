@@ -4,6 +4,80 @@ Recurring SEO/GEO content agent run log. One entry per publish cycle.
 
 ---
 
+## 2026-12-19 — Localization backfill: how-to-manifest-on-paper (pt + es + de + fr)
+
+**Topic:** pt/es/de/fr backfill of the how-to-manifest-on-paper guide — the standing biggest lever per the
+localization-first rule (localized pages rank p5-7 vs en p16+; debt stood at 10 guides × 4 languages).
+On-paper chosen first from the debt per the 12-13 "next up" note: it anchors the proven writing-intent
+cluster (369 / scripting / 55x5 / on-paper are the GSC earners), it is the pillar the pillow page leads
+with, and GSC already shows the exact French intent converting ("manifestation ecrite" click at pos 4.5,
+"comment manifester à l'écrit" 6.7) with the es twin ("manifestar por escrito") flagged PRIORITY in
+keywords.md since 2026-08-06. No new English article this run (deliberate, per the standing rule).
+
+**URLs published (4 new):**
+- https://www.ai-manifest.com/pt/guides/how-to-manifest-on-paper.html ("como manifestar no papel"/"manifestação por escrito", você, R$ 2.500 freelance example, /br/ storefront)
+- https://www.ai-manifest.com/es/guides/how-to-manifest-on-paper.html ("cómo manifestar en papel"/"manifestar por escrito", tú MX, $8,000 pesos + cliente de Monterrey examples, /mx/ storefront)
+- https://www.ai-manifest.com/de/guides/how-to-manifest-on-paper.html ("Manifestieren auf Papier"/"Wünsche aufschreiben", du-Form, one honest "Bestellung beim Universum" aside, 500 € example, /de/ storefront)
+- https://www.ai-manifest.com/fr/guides/how-to-manifest-on-paper.html ("manifestation écrite"/"manifester à l'écrit" title-first per GSC, tutoiement, 500 € + client Horizon examples, /fr/ storefront)
+
+**Authenticity (§1.7, per language):** each localization written per-language by a dedicated agent against
+its language's newest register pages (pillow-method + 55x5), with uniquely named verification scripts
+(verify_pt/es/de/fr.py) per the 12-13 process note — no scratchpad collisions this time. Per-language scans
+all PASS: 0 body em-dashes, 0 blocklist calques, 0 "não é X, é Y"-type constructions (de: zero "sondern"
+at all), no stiff paragraph-opening connectors, sentence-length variance confirmed (sub-6-word and
+30+-word sentences present on every page). Honest framing intact on all four: Mueller & Oppenheimer 2014
+(14.6% vs 8.8% verbatim overlap) with the Morehead/Dunlosky/Rawson 2019 shrinks-with-review caveat,
+"the paper itself has no power" lead stance, research framed as note-taking not manifestation ("plausível,
+não comprovado" / "plausible, no probada" / "plausibel, nicht bewiesen" / "plausible, pas prouvé"), no
+outcome promises. Each page adds a fresh first-person disagreeable stance: pt backs the gratitude list
+over the 369 ("bonito não sustenta hábito"), es backs scripting over 369, de backs the future-self letter
+("55 identische Zeilen trainieren hauptsächlich das Handgelenk"), fr backs scripting with the honest
+counter-objection kept in.
+
+**SEO/GEO (§2.7):** titles 50-60 chars keyword-front-loaded (pt 50, es 57, de 60, fr 55 — fr front-loads
+"Manifestation Écrite" per GSC), metas 148-158 chars, one H1 each; Article + BreadcrumbList + FAQPage
+JSON-LD on all 4 with inLanguage, datePublished/dateModified 2026-12-19, all parse; FAQ JSON-LD
+byte-identical to visible FAQ on all 4; canonical = og:url = mainEntityOfPage, self-referencing, untagged;
+cta-inline immediately before first H2 + end cta-box on all 4; exactly 4 ct positions per page
+(web-nav/web-intro/web-ctabox/web-footer ×2) on the local storefront, zero store URLs or ct tokens in
+JSON-LD; 7 same-language internal links per page (369, scripting, 55x5, affirmations, gratitude prompts,
+pillow, manifestation journal), all resolving. Backlinks per language: homepage guide card (🖋️) + footer
+entry (placed after how-to-manifest-something, matching EN footer order — the localized footers order
+pillow earlier, so "between" was impossible), pillow-method lead link + related entry flipped from the
+absolute English URL to the local page with every "(em inglês)/(guía en inglés)/(auf Englisch)/(guide en
+anglais)" note removed; the de pillow related list was missing the on-paper entry entirely and gained it.
+Independent parent-side verification across all 4 pages + 8 backlink files: ALL PASS (the only flags were
+the checker's own false positives on /pt/ and /de/ directory hrefs). Sitemap: on-paper cluster expanded
+3 → 7 entries, full 8-way bidirectional hreflang (en/pt-BR/es/de/fr/it/nl/x-default) on all 7, lastmod
+2026-12-19 on all 15 touched entries (7 cluster + 4 homepages + 4 pillow pages), 377 entries total, XML
+validated, 0 duplicates, every loc resolves to a file, privacy/terms still excluded. robots.txt
+re-verified open to GPTBot/OAI-SearchBot/ClaudeBot/PerplexityBot/Google-Extended and the rest. llms.txt:
+no change needed (en on-paper line present; no new en guide this run). geo-log + keywords notes appended.
+
+**Deploy:** no VERCEL_TOKEN in env → Vercel Git integration on push to main. Staged commits per language
+slice, then sitemap+logs. IndexNow submission after push (13 URLs: 4 new + 4 homepages + 4 pillow pages +
+sitemap-refreshed en page); result in run output. Live check after deploy noted in run output.
+
+**Off-site recommendation for Yagel this cycle:** lowest-friction first — docs/geo-outreach/ still holds
+three ready-to-post drafts plus POSTING-GUIDE.md; post one this week. If you'd rather ride this round:
+the FR intent is the proven one — r/lawofattraction's French sibling threads and the "manifestation
+écrite, ça marche vraiment ?" questions on French-speaking forums have zero sourced answers; a short
+reply with the two-sided take (Mueller & Oppenheimer's 14.6% vs 8.8% verbatim-copy gap, plus the honest
+"the 2019 replication shrank the effect") linking the new fr guide would be the first sourced answer, and
+the page already ranks-adjacent at pos 4.5-6.7 on that exact phrasing.
+
+**Failed/skipped:** author bio page still pending (org byline kept). GSC sitemap submission not attempted
+(403 scope issue, documented 2026-11-12/11-19). Site-wide footer sync on older pages still open. No new
+English article this run (deliberate, per localization-first rule).
+
+**Next up:** backfill debt now 9 guides × 4 languages = 36 pages (why-manifestation, lucky-girl, money,
+love, 999, 8888, new-moon, law-of-assumption, how-to-manifest-a-job). Next pick per the same cluster
+logic: how-to-manifest-money (biggest head term in the debt) or law-of-assumption-neville-goddard
+(lineage hub the pillow/whisper pages cite). Next new-article candidate: full moon release ritual
+(validated 12-13; Briñol/Petty 2013 write-and-discard study as the citation unit).
+
+---
+
 ## 2026-12-13 — Whisper Method Manifestation (en + pt/es/de/fr/it/nl)
 
 **Topic:** whisper method manifestation — with the §2.6 map, Pillar D, and the angel-extension list all

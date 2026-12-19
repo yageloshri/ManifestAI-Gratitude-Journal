@@ -513,3 +513,13 @@ has dedicated intent and viral TikTok demand).
   together (método do sussurro / método del susurro / Whisper Methode / méthode du chuchotement /
   metodo del sussurro / fluistermethode). Watch GSC for "whisper method" + local variants; the
   self-whisper FAQ answer targets the "whisper method on yourself" long tail.
+- "On-paper localization backfill" (2026-12-19 round): no new en topic — the round localized
+  how-to-manifest-on-paper into pt/es/de/fr, the writing-intent cluster's comparison hub and the
+  12-13 "next up" pick. The fr page targets the GSC-proven pair head-on ("manifestation ecrite"
+  click at pos 4.5, "comment manifester à l'écrit" 6.7 — both earned before a fr page existed);
+  es targets "manifestar por escrito" (PRIORITY since 2026-08-06); pt "como manifestar no papel" /
+  "manifestação por escrito"; de "Manifestieren auf Papier" / "Wünsche aufschreiben". The en/it/nl
+  trio's hreflang cluster expanded to the full 7 languages. Open backfill now: why-manifestation +
+  lucky-girl + money + love + 999 + 8888 + new-moon + law-of-assumption + how-to-manifest-a-job
+  (pt/es/de/fr) = 36 pages. Next pick by the same cluster logic: how-to-manifest-money (biggest
+  head term in the debt) or law-of-assumption-neville-goddard (the lineage hub pillow/whisper cite).
