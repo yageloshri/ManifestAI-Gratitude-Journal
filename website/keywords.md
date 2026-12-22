@@ -523,3 +523,18 @@ has dedicated intent and viral TikTok demand).
   lucky-girl + money + love + 999 + 8888 + new-moon + law-of-assumption + how-to-manifest-a-job
   (pt/es/de/fr) = 36 pages. Next pick by the same cluster logic: how-to-manifest-money (biggest
   head term in the debt) or law-of-assumption-neville-goddard (the lineage hub pillow/whisper cite).
+- "Full moon ritual" (2026-12-22 round): the candidate the 12-13 geo-log flagged (full-moon release was
+  an unlinked table row on new-moon-manifestation-ritual.html since 11-19). WebSearch confirmed a
+  sourceless lifestyle SERP (YourTango, mindbodygreen, Bustle, Hola, shop-PDF "moon ritual guides")
+  split between release lists and breathing exercises. Ships as
+  `/guides/full-moon-manifestation-ritual.html` in all 7 languages, one day before the Dec 23-24 Cold
+  Moon (closest full moon since Jan 2018 — timeliness hook printed in every version with localized
+  peak-night dates). Differentiators: Briñol/Petty 2013 (Psychological Science) write-and-discard
+  experiments as the mechanism behind the burn step (trash can worked, recycle bin worked, imagining
+  did nothing — Petty quoted verbatim), Rotton & Kelly 1985 (<1% of variance across 37 studies) and
+  Cajochen 2013 (the sleep wobble, with the author's own skepticism) as the honest lunar-effect answer.
+  Intent split kept clean: new-moon page owns intention-setting; this page owns review + release and
+  links the pair into a monthly loop (closed on-site in en/it/nl; new-moon still missing pt/es/de/fr).
+  Localized heads: ritual de lua cheia / ritual de luna llena / Vollmondritual + Vollmond loslassen /
+  rituel de pleine lune + pleine lune lâcher prise / rituale di luna piena / volle maan ritueel +
+  volle maan loslaten.

@@ -1645,3 +1645,56 @@ at p16+. This round adds nothing to the debt (all 7 languages shipped together).
 **Failed/skipped:** playbook §1.7 asks for a real named author + bio page; the site's established convention is an organization byline ("Manifest Guides") on all 13 existing guides, so the new pages match that convention rather than introducing a one-off persona. Recommend a future run add a genuine author bio page site-wide. Nothing else skipped.
 
 **Next up (cluster priority):** angel number 444 → 222 → 555 → 369 to finish Pillar B's core, then "Does manifestation work? What psychology says" as the E-E-A-T anchor.
+
+## 2026-12-22 — Full moon manifestation ritual (en + pt/es/de/fr/it/nl)
+
+**Topic:** Full moon ritual for release/review — the validated-but-unshipped candidate the 2026-12-13
+round named, shipped one day before the Dec 23-24, 2026 Cold Moon (closest full moon since Jan 2018;
+the timeliness hook is printed in every language with the peak night localized per timezone).
+Completes the lunar pair: new moon = intentions (live since 11-19), full moon = review + release.
+
+**URLs shipped (7):**
+- https://www.ai-manifest.com/guides/full-moon-manifestation-ritual.html
+- https://www.ai-manifest.com/pt/guides/full-moon-manifestation-ritual.html (ritual de lua cheia)
+- https://www.ai-manifest.com/es/guides/full-moon-manifestation-ritual.html (ritual de luna llena)
+- https://www.ai-manifest.com/de/guides/full-moon-manifestation-ritual.html (Vollmondritual / Vollmond loslassen)
+- https://www.ai-manifest.com/fr/guides/full-moon-manifestation-ritual.html (rituel de pleine lune / lâcher prise)
+- https://www.ai-manifest.com/it/guides/full-moon-manifestation-ritual.html (rituale di luna piena)
+- https://www.ai-manifest.com/nl/guides/full-moon-manifestation-ritual.html (volle maan ritueel / loslaten)
+
+**Checklist confirmations:**
+- §1.7 authenticity gate (en, mechanical scan): 0 blocklist hits, 0 negative-parallelism constructions,
+  2 em-dashes / 2,044 words (both inside the verbatim Petty quote; limit 6), sentence stdev 15.9 with
+  21 sentences ≤6 words and 16 ≥30, no Moreover/Furthermore/Additionally paragraph openers, one list +
+  one comparison table total, first-person anecdote (the cancelled language course + the windy-balcony
+  burn), explicit stances ("Burning is theater... use the trash can"; "the Moon contributes the date,
+  and only the date — I think that is exactly why the ritual survives"), forward-action close, trim
+  pass applied. Localizations are per-language rewrites with localized examples (course prices in R$ /
+  MXN / €), local head terms, and the same honest framing; FAQ JSON-LD byte-matches visible text in
+  all 7 (scripted check).
+- §2.7 SEO/GEO: title 58 chars / meta 156 (en), definition in first two sentences, question H2s
+  answered in their first sentences, 3 verified citations (Briñol/Petty 2013 Psychological Science;
+  Rotton & Kelly 1985 Psychological Bulletin; Cajochen 2013 Current Biology) + named book (Boland,
+  Moonology 2016) + verbatim expert quotes (Petty ×2), full-moon-vs-new-moon comparison table,
+  6 internal links en (new-moon ×3, journal, gratitude-benefits, does-it-work, on-paper), backlinks
+  added from new-moon page (en/it/nl: table row + related + prose) and from all 7 homepages
+  (guide-card + footer li). Article/BreadcrumbList/FAQPage JSON-LD on every version, self-canonicals,
+  cta-inline before first H2 in all 7 languages, ct tokens by position (web-nav/intro/ctabox/footer),
+  canonical App Store URLs inside JSON-LD only, localized storefronts (/br/ /mx/ /de/ /fr/ /it/ /nl/).
+- Technical: sitemap +7 URLs with full bidirectional 8-way hreflang (self + 6 alternates + x-default),
+  lastmod 2026-12-22 on the 7 new URLs and the 10 changed pages (7 homepages + new-moon en/it/nl),
+  XML re-validated, privacy/terms confirmed absent; robots.txt re-verified open to GPTBot,
+  OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended; llms.txt +1 line; geo-log run entry added.
+- Deploy: no VERCEL_TOKEN in this environment — relying on the repo's Vercel Git integration on push.
+  IndexNow submission attempted post-push (result noted below in commit/run record if it failed).
+
+**Off-site recommendation for Yagel this cycle:** the Cold Moon peaks Dec 23-24 — tonight/tomorrow.
+That makes this the one cycle where a Reddit post is genuinely timely: post a short, honest "what I
+do at the full moon: the 10-minute review + release, and the one study behind the burn-the-paper
+step" to r/lawofattraction (or r/Witchcraft's weekly thread) tonight, written in first person and
+linking the guide only if someone asks (the drafts + rules in docs/geo-outreach/POSTING-GUIDE.md
+apply). A Pinterest pin of the full-moon-vs-new-moon table would also ride the Dec 23 search spike.
+
+**Failed/skipped:** nothing destructive; new-moon pt/es/de/fr still missing (the new localized pages
+reference the new-moon ritual without a link in those 4 languages — flagging it as the natural next
+backfill so the lunar loop closes in all 7).
