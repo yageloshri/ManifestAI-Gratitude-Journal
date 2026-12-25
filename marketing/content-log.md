@@ -1698,3 +1698,59 @@ apply). A Pinterest pin of the full-moon-vs-new-moon table would also ride the D
 **Failed/skipped:** nothing destructive; new-moon pt/es/de/fr still missing (the new localized pages
 reference the new-moon ritual without a link in those 4 languages — flagging it as the natural next
 backfill so the lunar loop closes in all 7).
+
+## 2026-12-25 — Localization backfill: new-moon-manifestation-ritual (pt/es/de/fr)
+
+**Topic:** No new English article this round. Per the standing localization priority (playbook §4: one
+more localized page is worth more than one more English page) and the 12-22 run's explicit flag, the
+round localized `new-moon-manifestation-ritual.html` into pt/es/de/fr, closing the lunar
+intentions-release loop in all 7 languages. The four 3-day-old full-moon localizations referenced the
+new-moon ritual with nothing to link to; they now link it three ways each. Timing: ~2 weeks ahead of the
+Jan 8-9, 2027 new moon.
+
+**URLs published (4):**
+- https://www.ai-manifest.com/pt/guides/new-moon-manifestation-ritual.html (ritual de lua nova)
+- https://www.ai-manifest.com/es/guides/new-moon-manifestation-ritual.html (ritual de luna nueva, MX register)
+- https://www.ai-manifest.com/de/guides/new-moon-manifestation-ritual.html (Neumond-Ritual + "Bestellung beim Universum" — the top de head term, worked into meta, lead and body with the Bärbel Mohr attribution)
+- https://www.ai-manifest.com/fr/guides/new-moon-manifestation-ritual.html (rituel de nouvelle lune / poser ses intentions)
+
+**Checklist confirmations:**
+- §1.7 authenticity (per-language rewrites of the live en page, not MT): 0 blocklist-equivalent hits, 0
+  negative-parallelism constructions, 0 body em-dashes (the only 2 on pt/fr sit in template chrome:
+  footer note + icon alt), no Moreover-class paragraph openers, sentence-length variance carried over
+  from the en original (fragments + 30-word sentences per language), localized examples (candidaturas /
+  solicitudes "antes del domingo" / Bewerbungen "Portfolio bis Sonntag" / candidatures "avant dimanche"),
+  the en page's stance kept per language ("trate a lua como um calendário, não como uma fonte de
+  energia" etc.), forward-action FAQ close. Per-language MT-tell read-through done (es in MX register:
+  "te cachas", "scrollear"; de du-form; fr tutoiement; pt-BR "rolar o feed").
+- §2.7 SEO/GEO: titles 52-59 chars keyword-front-loaded, metas 139-160 chars, one H1, question H2s
+  answered in their first 2-3 sentences, definition in the first 2 sentences, Rotton & Kelly 1985 +
+  Cajochen 2013 citations kept, lunar-cycle comparison table, 8 internal links per page (369 method,
+  affirmations, gratitude prompts, morning routine, full-moon ×2, does-it-work, on-paper, journal,
+  vision-board ideas in related), full-moon sibling + homepage updated to link BACK in each language
+  (prose + table header + related; guide card 🌑 + footer li). Article/BreadcrumbList/FAQPage JSON-LD,
+  FAQ byte-matches visible text (scripted check), self-canonicals, og:locale per language.
+- Measurement (§3): cta-inline before first H2 on all 4; ct tokens web-nav/web-intro/web-ctabox/
+  web-footer; localized storefronts /br/ /mx/ /de/ /fr/; no App Store URL in any JSON-LD; Vercel
+  insights script present (inherited from template).
+- Technical: sitemap 384 → 388 URLs; new-moon hreflang cluster expanded 3 → 7 entries, all 8-way
+  bidirectional (self + 6 alternates + x-default); lastmod real dates (new pages + edited full-moon
+  pages + 4 homepages = 2026-12-25; untouched en/it/nl new-moon kept 2026-12-22); XML re-validated;
+  every sitemap URL verified to resolve to a file; privacy/terms confirmed absent from sitemap;
+  robots.txt verified open to GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended.
+  llms.txt unchanged (en URL already listed; translations add no line). geo-log.md run entry appended.
+
+**Deploy:** no VERCEL_TOKEN in this environment — relying on the repo's Vercel Git integration on push
+to main. IndexNow: submitted post-push (4 new URLs + 4 full-moon siblings + 4 homepages), result in
+the run record.
+
+**Off-site recommendation for Yagel this cycle:** Pinterest move. The next new moon lands Jan 8-9, 2027,
+straight into New Year's resolution season — pin the lunar-cycle table (new moon = intentions, full moon
+= release) as a single graphic captioned "the monthly reset that replaces resolutions", linking the en
+guide. Pinterest's manifestation boards surge in the first week of January, and the ready drafts +
+rules in docs/geo-outreach/POSTING-GUIDE.md apply.
+
+**Failed/skipped:** nothing destructive; author bio page still pending (org byline "Manifest Guides"
+kept, consistent with all existing guides). Backfill debt now 8 guides × 4 languages; next pick by the
+standing cluster logic: how-to-manifest-money (biggest head term in the debt) or
+law-of-assumption-neville-goddard (the lineage hub pillow/whisper cite).

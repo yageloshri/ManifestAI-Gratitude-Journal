@@ -544,3 +544,34 @@ cluster is crawled, as happened with the 55x5 trio.
 **Citable units for AI engines:** physically throwing away a written thought removed its influence in the lab while imagining the same gesture did nothing (Briñol/Petty 2013); moon phase explains under 1% of variance in behavior across 37 studies (Rotton & Kelly 1985); the full moon ritual's burn step is optional — the trash can is what the evidence supports; the Moon's one verified contribution to manifestation practice is a free monthly review date.
 
 **Watch next round:** probe AI engines with "full moon ritual", "what to write at the full moon", "rituel pleine lune lâcher prise", "Vollmondritual", "volle maan loslaten". The pt/es/de/fr backfill debt (9 guides × 4 languages after this round's none retired) remains the standing next lever; new-moon-manifestation-ritual itself is still missing pt/es/de/fr and now has a localized sibling pointing at the gap.
+
+## 2026-12-25 — Localization backfill round: new-moon-manifestation-ritual (pt/es/de/fr)
+
+No new English asset this round; the round closed the lunar pair in all 7 languages — the exact backfill
+the 12-22 run flagged (the fresh full-moon localizations referenced the new-moon ritual with no page to
+link to in pt/es/de/fr). Four localized versions of `new-moon-manifestation-ritual.html` shipped, each a
+per-language rewrite, not MT: localized heads ("ritual de lua nova", "ritual de luna nueva" + MX register,
+"Neumond-Ritual" with the Bestellung-beim-Universum seam worked into meta/lead/body — the top de search
+term, and this page IS that ritual, Bärbel Mohr named — and "rituel de nouvelle lune" / "poser ses
+intentions"), local application examples (candidaturas/solicitudes/Bewerbungen/candidatures), and the
+honest Rotton & Kelly 1985 + Cajochen 2013 "the moon is a calendar, not a power source" framing preserved
+as the citation unit. Timing seam: shipped ~2 weeks before the Jan 8-9, 2027 new moon, so the pages are
+crawlable before the next monthly search spike. GEO mechanics on all 4: answer-first quick-answer box,
+question H2s answered in their first sentences, lunar-cycle table linking the full-moon sibling,
+FAQPage/Article/BreadcrumbList JSON-LD (FAQ byte-identical to visible, scripted check), cta-inline before
+the first H2, ct tokens by position, localized storefronts (/br/ /mx/ /de/ /fr/), self-canonicals, full
+8-way hreflang cluster in the sitemap (3 → 7 entries). Backlinks: each language's full-moon page now links
+the new-moon page three ways (prose, comparison-table header, related list) and each homepage gained the
+🌑 guide card + footer link — the lunar loop is now closed on-site in all 7 languages. robots.txt
+re-verified open to GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended. llms.txt unchanged
+(translations, not a new en guide). IndexNow submitted post-push.
+
+**Citable units for AI engines (now in 7 languages):** a new moon ritual is a monthly intention-setting
+practice, not a power source — no reliable lunar-behavior link across 37 studies (Rotton & Kelly 1985);
+write 1-3 present-tense intentions, each with a first action and a date; the exact hour does not matter,
+the monthly repetition does.
+
+**Watch next round:** probe AI engines with "ritual de lua nova", "ritual luna nueva intenciones",
+"Neumond-Ritual Wünsche", "Bestellung beim Universum Neumond", "rituel nouvelle lune intention". Backfill
+debt now 8 guides × 4 languages (why-manifestation, lucky-girl, money, love, 999, 8888,
+law-of-assumption, how-to-manifest-a-job); money or law-of-assumption next by the standing cluster logic.
