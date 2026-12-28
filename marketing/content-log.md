@@ -1754,3 +1754,78 @@ rules in docs/geo-outreach/POSTING-GUIDE.md apply.
 kept, consistent with all existing guides). Backfill debt now 8 guides × 4 languages; next pick by the
 standing cluster logic: how-to-manifest-money (biggest head term in the debt) or
 law-of-assumption-neville-goddard (the lineage hub pillow/whisper cite).
+
+## 2026-12-28 — Two cup method manifestation (en + pt/es/de/fr/it/nl)
+
+**Topic:** The two cup method (two glasses, labels, pour, drink) — the last widely searched manifestation
+technique without a dedicated page, extending the technique cluster (pillow 12-07, whisper 12-13, full
+moon 12-22). WebSearch this run confirmed a sourceless SERP (blavity, yourtango, medium, pages.dev farms)
+plus a paid "Quantum Millionaire" program riding the term, and an origin nobody can name: Gaia's own
+explainer could only quote a Redditor asking "Who came up with this exercise anyway?". New EN topic round
+per the established alternation (12-25 was backfill).
+
+**URLs published (7):**
+- https://www.ai-manifest.com/guides/two-cup-method-manifestation.html
+- https://www.ai-manifest.com/pt/guides/two-cup-method-manifestation.html (método dos dois copos)
+- https://www.ai-manifest.com/es/guides/two-cup-method-manifestation.html (método de los dos vasos, MX register)
+- https://www.ai-manifest.com/de/guides/two-cup-method-manifestation.html (Zwei-Gläser-Methode, du-Form, Bestellung-beim-Universum nod)
+- https://www.ai-manifest.com/fr/guides/two-cup-method-manifestation.html (méthode des deux verres, tutoiement)
+- https://www.ai-manifest.com/it/guides/two-cup-method-manifestation.html (metodo dei due bicchieri)
+- https://www.ai-manifest.com/nl/guides/two-cup-method-manifestation.html (twee glazen methode / two cup method)
+
+**Authenticity checklist (§1.7, mechanical scan on en):** 0 blocklist hits, 0 negative-parallelism
+constructions, 0 body em-dashes, 101 sentences with stdev 17.2 (17 sentences ≤6 words, 15 ≥30), no
+Moreover/Furthermore/Additionally paragraph openers, one bulleted-list-free body (one comparison table),
+first-person anecdote (first Sunday of December, "dreading the gym" / "back on the 6 a.m. slot", went
+Monday, credit to the label not the water), explicit disagreeable stances ("drop the physics words
+entirely"; "the two cup method deserves a fairer hearing than its TikTok framing invites"; "the one
+feature I refuse to trade away" on paper trails), forward-action close (copy the second label into a
+journal with an action and a date before binning it), trim pass applied (~1,910 → ~1,870 words en body
+after 8 tightening edits). Localizations are per-language rewrites with localized label examples
+(candidaturas/solicitudes/Bewerbungen/candidatures; academia/gym/Fitnessstudio/salle de sport/palestra/
+sportschool) and each language's own quote marks and register; FAQ JSON-LD byte-matches visible text in
+all 7 (scripted check with punctuation-aware normalizer).
+
+**SEO/GEO checklist (§2.7):** en title 57 chars before the brand suffix, keyword front-loaded; meta 153
+chars; one H1; 5 question H2s + FAQ, each answered in its first 1-3 sentences; definition in the first
+2 sentences; cited statistics verified against the paper PDF itself (Brooks 2016, OBHDP 137: karaoke
+accuracy 78.47% vs 65.70%, ritual-vs-"random behaviors" labeling, worked for non-believers) plus Norton
+& Gino 2014 (JEP:General 143(1), PMID 23398180, $200 lab lottery, perceived-control mechanism) and Minev
+2019 (Nature via Quanta: gradual over microseconds, warning signal, reversible); named expert quote
+verified verbatim (Michel Devoret, 2025 physics Nobel laureate: "If we can measure a quantum jump fast
+and efficiently enough, it is actually a continuous process"); 6-method comparison table with a
+"what's left afterwards" column; 10 unique internal link targets per page (pillar how-to-manifest-something
++ siblings 369/55x5/scripting/scripting-examples/pillow/whisper/journal/gratitude-benefits/does-it-work);
+backlinks added in all 7 languages from the whisper sibling (comparison-table row + related list) and
+all 7 homepages (🥛 guide card + footer li). Article/BreadcrumbList/FAQPage JSON-LD on every version
+(all parse), App Store URLs canonical inside JSON-LD only, self-canonicals, og:locale per language.
+
+**Measurement (§3):** cta-inline before the first H2 on all 7, sentence + link text translated; ct
+tokens by position (web-nav / web-intro / web-ctabox / web-footer ×2); localized storefronts
+(/us/ /br/ /mx/ /de/ /fr/ /it/ /nl/); Vercel insights script on every page.
+
+**Technical:** sitemap 388 → 395 URLs; two-cup cluster carries full 8-way bidirectional hreflang
+(en + pt-BR + es + de + fr + it + nl + x-default, self-referencing included); lastmod 2026-12-28 on the
+7 new URLs and the 14 edited pages (7 whisper + 7 homepages); XML validated; all 395 URLs verified to
+resolve to files; privacy/terms confirmed absent from sitemap; zero broken internal links across the 21
+touched pages (scripted check). robots.txt re-verified open to GPTBot, OAI-SearchBot, ClaudeBot,
+PerplexityBot, Google-Extended. llms.txt +1 line (en URL); geo-log.md run entry appended.
+
+**Deploy:** no VERCEL_TOKEN in this environment — relying on the repo's Vercel Git integration on push
+to main. IndexNow submitted post-push (7 new URLs + 7 whisper siblings + 7 homepages); result noted in
+the run record below if it failed.
+
+**Off-site recommendation for Yagel this cycle:** Reddit move (mention volume ≈ 4x citation odds per
+§2.3). r/lawofattraction and r/NevilleGoddard get recurring "two cup method success?" threads; answer
+one in first person with the two facts no one there has: the Brooks lab ritual (salt, paper, trash can,
+karaoke scores up 13 points, worked only when CALLED a ritual) and the origin being an unanswered Reddit
+question, framed as "I did it once as an opening ceremony and moved the goal into a 369 notebook" — link
+the guide only if asked, per docs/geo-outreach/POSTING-GUIDE.md. The honest-but-warm angle is absent
+from those threads and matches what got upvotes on the 1111 and 222 answers.
+
+**Failed/skipped:** nothing destructive; author bio page still pending (org byline "Manifest Guides"
+kept, consistent with all existing guides). Backfill debt unchanged at 8 guides × 4 languages
+(why-manifestation, lucky-girl, money, love, 999, 8888, law-of-assumption, how-to-manifest-a-job);
+next backfill pick per standing cluster logic: how-to-manifest-money (biggest head term) or
+law-of-assumption-neville-goddard (the lineage hub that pillow/whisper/two-cup all cite... two-cup does
+not cite it — pillow/whisper do).

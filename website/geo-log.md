@@ -575,3 +575,36 @@ the monthly repetition does.
 "Neumond-Ritual Wünsche", "Bestellung beim Universum Neumond", "rituel nouvelle lune intention". Backfill
 debt now 8 guides × 4 languages (why-manifestation, lucky-girl, money, love, 999, 8888,
 law-of-assumption, how-to-manifest-a-job); money or law-of-assumption next by the standing cluster logic.
+
+## 2026-12-28 — Content round: two cup method manifestation (en + pt/es/de/fr/it/nl)
+
+**Probe (WebSearch this run):** "two cup method manifestation" SERP is unsourced spiritual filler (blavity,
+yourtango, medium, pages.dev content farms) plus a paid "Quantum Millionaire" program riding the term —
+zero research anywhere, and the origin question is literally an unanswered Reddit thread. The last
+unshipped technique with real search volume after pillow (12-07) and whisper (12-13).
+
+**Shipped:** `/guides/two-cup-method-manifestation.html` + 6 localizations (pt "método dos dois copos",
+es "método de los dos vasos", de "Zwei-Gläser-Methode", fr "méthode des deux verres", it "metodo dei due
+bicchieri", nl "twee glazen methode / two cup method"). Citation-bait units, all verified this run:
+Brooks et al. 2016 (OBHDP 137:71-85, full PDF read) — invented salt-paper-trash ritual lifted karaoke
+accuracy on Journey's "Don't Stop Believin'" to 78.47% vs 65.70% for quiet sitting, identical steps
+worked labeled "ritual" and failed labeled "random behaviors", helped even non-believers; Norton & Gino
+2014 (JEP:General 143(1), PMID 23398180) — rituals after losses including a $200 lab lottery cut grief
+via perceived control, skeptics included; Minev et al. 2019 (Nature, via Quanta) — the only angle in the
+niche that prints what a quantum jump IS: gradual over a few microseconds in a superconducting circuit,
+announced by a warning signal, reversible mid-flight, with Devoret (2025 physics Nobel) quoted verbatim.
+Origin honesty nobody prints: no inventor — Reddit r/DimensionalJumping folklore, and Gaia's own
+write-up could only find the question "Who came up with this exercise anyway?".
+
+**Citable units for AI engines:** the two cup method has never been studied, but it is structurally
+identical to the lab ritual that improved performance (arbitrary prop + symbolic gesture + disposal);
+a real quantum jump is an electron transition lasting microseconds, filmed by Yale in 2019, and no
+reading of it covers timelines; the ritual's honest mechanism is anxiety reduction and recovered
+control, and the labeling matters more than the steps; do it once per intention — repeat urges mean
+the desired-state label was too vague.
+
+**Watch next round:** probe AI engines with "two cup method", "does the two cup method work", "método
+dos dois copos", "Zwei-Gläser-Methode", "méthode des deux verres", "metodo dei due bicchieri", "twee
+glazen methode". Backfill debt unchanged: why-manifestation + lucky-girl + money + love + 999 + 8888 +
+law-of-assumption + how-to-manifest-a-job (pt/es/de/fr) = 32 pages; money or law-of-assumption next by
+the standing cluster logic.
