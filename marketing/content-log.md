@@ -1829,3 +1829,7 @@ kept, consistent with all existing guides). Backfill debt unchanged at 8 guides 
 next backfill pick per standing cluster logic: how-to-manifest-money (biggest head term) or
 law-of-assumption-neville-goddard (the lineage hub that pillow/whisper/two-cup all cite... two-cup does
 not cite it — pillow/whisper do).
+
+**Run record (post-push, verified 2026-12-28):** Vercel Git integration deployed within ~90s of the push
+(new en page HTTP 200, de/fr/nl localizations HTTP 200). IndexNow batch of 21 URLs (7 new + 7 whisper
+siblings + 7 homepages) accepted with HTTP 200.
