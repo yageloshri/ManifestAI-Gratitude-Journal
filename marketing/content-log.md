@@ -1894,3 +1894,7 @@ with all existing guides). Backfill debt now 7 guides × 4 languages (why-manife
 love, 999, 8888, law-of-assumption, how-to-manifest-a-job); next pick by the standing cluster logic:
 law-of-assumption-neville-goddard (the lineage hub pillow/whisper cite) or how-to-manifest-love
 (pairs with money, same how-to cluster).
+
+**Run record (post-push, verified 2026-12-31):** Vercel Git integration deployed within ~100s of the
+push (all 4 new localized pages HTTP 200; live sitemap carries the 7-language money cluster). IndexNow
+batch of 12 URLs (4 new + 4 on-paper siblings + 4 homepages) accepted with HTTP 200.
