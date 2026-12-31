@@ -1833,3 +1833,64 @@ not cite it — pillow/whisper do).
 **Run record (post-push, verified 2026-12-28):** Vercel Git integration deployed within ~90s of the push
 (new en page HTTP 200, de/fr/nl localizations HTTP 200). IndexNow batch of 21 URLs (7 new + 7 whisper
 siblings + 7 homepages) accepted with HTTP 200.
+
+## 2026-12-31 — Localization backfill: how-to-manifest-money (pt/es/de/fr)
+
+**Topic:** No new English article this round, per the established alternation (12-28 was a new EN topic)
+and the standing localization priority (playbook §4). The round localized `how-to-manifest-money.html`
+into pt/es/de/fr — the biggest head term in the backfill debt, named "next pick" by both the 12-25 and
+12-28 runs. The money cluster's hreflang set expanded 3 → 7 languages.
+
+**URLs published (4):**
+- https://www.ai-manifest.com/pt/guides/how-to-manifest-money.html (como manifestar dinheiro, R$ figures)
+- https://www.ai-manifest.com/es/guides/how-to-manifest-money.html (cómo manifestar dinero, MX register, peso figures)
+- https://www.ai-manifest.com/de/guides/how-to-manifest-money.html (Geld manifestieren, du-Form, Dispo example, Bestellung-beim-Universum lead with Bärbel Mohr attribution)
+- https://www.ai-manifest.com/fr/guides/how-to-manifest-money.html (comment manifester de l'argent, tutoiement, livret A example)
+
+**Checklist confirmations:**
+- §1.7 authenticity (per-language rewrites of the live en page, not MT): 0 blocklist-equivalent hits,
+  0 negative-parallelism constructions, 0 body em-dashes on all 4 (scripted check; the only em-dashes
+  sit in pt/fr footer-note chrome), no Moreover-class paragraph openers (scripted scan for Além
+  disso/Además/Außerdem/Darüber hinaus/De plus/En outre), sentence-length variance carried from the en
+  original (fragments like "Dá." / "Sí." / "Ja." next to 30+-word sentences), localized currency
+  and examples per market (R$/pesos/Euro-Dispo/livret A; "antes de comer" MX idiom, "me da pendiente"),
+  the en page's stances kept per language (wishing alone moves nothing; anyone promising money by a
+  date for a fee is selling, not teaching), forward-action FAQ close. Per-language register check:
+  pt-BR você, es MX tú ("checa", "te rete"), de du-Form, fr tutoiement.
+- §2.7 SEO/GEO: titles 52-55 chars keyword-front-loaded, metas 147-153 chars, one H1, question H2s
+  answered in their first 2-3 sentences, definition in the first 2 sentences, Oettingen & Mayer 2002 +
+  Kappes & Oettingen 2011 citations kept, vague-vs-specific comparison table localized per currency,
+  5 body internal links per page (scripting method, gratitude prompts, affirmations guide, 369 method,
+  369 how-to) + 5 related links (affirmations, does-it-work, on-paper, scripting examples, new moon),
+  backlinks added in all 4 languages from the on-paper sibling (vague-wishes bullet prose link +
+  related-list item) and all 4 homepages (💰 guide card + footer li). Article/BreadcrumbList/FAQPage
+  JSON-LD on every version (all parse), FAQ byte-matches visible text (scripted check), self-canonicals,
+  og:locale per language, byline "Guias Manifest / Guías de Manifest / Manifest Guides / Guides Manifest".
+- Measurement (§3): cta-inline before the first H2 on all 4, sentence + link text translated; ct tokens
+  by position (web-nav / web-intro / web-ctabox / web-footer); localized storefronts /br/ /mx/ /de/ /fr/;
+  no App Store URL in any JSON-LD (scripted check); Vercel insights script on every page.
+- Technical: sitemap 395 → 399 URLs; money cluster hreflang expanded 3 → 7 entries, all 8-way
+  bidirectional (self + 6 alternates + x-default, scripted self-reference check); lastmod real dates
+  (4 new pages + 4 edited homepages + 4 edited on-paper pages = 2026-12-31; untouched en/it/nl money
+  pages kept 2026-10-24/10-31); XML re-validated; all 399 URLs verified to resolve to files;
+  privacy/terms confirmed absent from sitemap; robots.txt verified open to GPTBot, OAI-SearchBot,
+  ClaudeBot, PerplexityBot, Google-Extended. llms.txt unchanged (en URL already listed; translations
+  add no line). geo-log.md run entry appended.
+
+**Deploy:** no VERCEL_TOKEN in this environment — relying on the repo's Vercel Git integration on push
+to main. IndexNow: submitted post-push (4 new URLs + 4 on-paper siblings + 4 homepages), result in the
+run record below.
+
+**Off-site recommendation for Yagel this cycle:** Quora move (per §2.3, off-site mentions are the
+strongest AI-visibility signal). "How do I manifest money?" and its es/pt twins are evergreen
+high-traffic Quora questions dominated by windfall promises. Answer one in first person with the two
+facts none of the top answers carry: the Oettingen & Mayer 2002 result (positive career fantasies →
+fewer applications, lower salaries two years later) and her mental-contrasting fix (wish, then
+obstacle), framed as "I write the line daily but tie it to one income action". Link the guide only if
+asked, per docs/geo-outreach/POSTING-GUIDE.md.
+
+**Failed/skipped:** nothing destructive; author bio page still pending (org byline kept, consistent
+with all existing guides). Backfill debt now 7 guides × 4 languages (why-manifestation, lucky-girl,
+love, 999, 8888, law-of-assumption, how-to-manifest-a-job); next pick by the standing cluster logic:
+law-of-assumption-neville-goddard (the lineage hub pillow/whisper cite) or how-to-manifest-love
+(pairs with money, same how-to cluster).

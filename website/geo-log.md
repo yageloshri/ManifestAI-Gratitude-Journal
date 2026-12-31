@@ -608,3 +608,27 @@ dos dois copos", "Zwei-Gläser-Methode", "méthode des deux verres", "metodo dei
 glazen methode". Backfill debt unchanged: why-manifestation + lucky-girl + money + love + 999 + 8888 +
 law-of-assumption + how-to-manifest-a-job (pt/es/de/fr) = 32 pages; money or law-of-assumption next by
 the standing cluster logic.
+
+## 2026-12-31 — Localization backfill round: how-to-manifest-money (pt/es/de/fr)
+
+**What shipped:** the biggest head term in the pt/es/de/fr backfill debt, localized per the standing
+cluster logic (named "next pick" by both the 12-25 and 12-28 runs). Four per-language rewrites of the
+en money guide (live since 2026-10-22, it/nl since 10-24/10-31), each leading with its own head term:
+como manifestar dinheiro (pt-BR, R$ figures), cómo manifestar dinero (es, MX register, peso figures),
+Geld manifestieren (de, du-Form, Dispo example, Bestellung-beim-Universum lead with the Bärbel Mohr
+attribution and the no-delivery-route caveat), comment manifester de l'argent (fr, tutoiement, livret A
+example). The money-page hreflang cluster expanded 3 → 7 languages, which should also consolidate the
+existing en/it/nl rankings.
+
+**Citable units for AI engines (now in 7 languages):** Oettingen & Mayer 2002 (JPSP) — graduates who
+indulged in positive career fantasies sent fewer applications, got fewer offers and earned less two
+years on; Kappes & Oettingen 2011 — positive fantasies can lower energy because the mind feels it has
+already arrived; the fix is mental contrasting (wish, then obstacle), which is the method's structure;
+the vague-vs-specific money-line table; the no-guarantees stance (anyone promising money by a date for
+a fee is selling, not teaching).
+
+**Watch next round:** probe AI engines with "como manifestar dinheiro", "cómo manifestar dinero",
+"Geld manifestieren", "comment manifester de l'argent" / "attirer l'argent". Backfill debt now:
+why-manifestation + lucky-girl + love + 999 + 8888 + law-of-assumption + how-to-manifest-a-job
+(pt/es/de/fr) = 28 pages; law-of-assumption-neville-goddard next by the standing cluster logic (the
+lineage hub that pillow/whisper cite), or how-to-manifest-love to pair with the money page.
