@@ -1974,3 +1974,7 @@ kept, consistent with all existing guides). Backfill debt unchanged at 7 guides 
 (why-manifestation, lucky-girl, love, 999, 8888, law-of-assumption, how-to-manifest-a-job); next
 backfill pick per standing cluster logic: law-of-assumption-neville-goddard (the lineage hub
 pillow/whisper cite) or how-to-manifest-love (pairs with the freshly localized money page).
+
+**Run record (post-push, verified 2027-01-01):** Vercel Git integration deployed within ~100s of the
+push (en/de/it/nl 111 pages HTTP 200; live sitemap carries the 7-language 111 cluster). IndexNow
+batch of 28 URLs (7 new + 7 pillars + 7 × 1111 siblings + 7 homepages) accepted with HTTP 200.
