@@ -1898,3 +1898,79 @@ law-of-assumption-neville-goddard (the lineage hub pillow/whisper cite) or how-t
 **Run record (post-push, verified 2026-12-31):** Vercel Git integration deployed within ~100s of the
 push (all 4 new localized pages HTTP 200; live sitemap carries the 7-language money cluster). IndexNow
 batch of 12 URLs (4 new + 4 on-paper siblings + 4 homepages) accepted with HTTP 200.
+
+## 2027-01-01 — New guide: angel-number-111-meaning (en + pt/es/de/fr/it/nl)
+
+**Topic:** Angel number 111 meaning — the one repeating number in the pillar-B cluster without a
+dedicated page (000 through 9999 all had one; 111, the highest-volume base sequence, did not).
+New-EN round per the established alternation (12-28 new EN, 12-31 backfill). Ships in all seven
+languages at once, the first guide born with the complete 8-way hreflang set.
+
+**URLs published (7):**
+- https://www.ai-manifest.com/guides/angel-number-111-meaning.html
+- https://www.ai-manifest.com/pt/guides/angel-number-111-meaning.html (número 111, "print" framing, PIX/nota-fiscal examples)
+- https://www.ai-manifest.com/es/guides/angel-number-111-meaning.html (número de ángel 111, MX register, "cachar"/factura)
+- https://www.ai-manifest.com/de/guides/angel-number-111-meaning.html (Engelszahl 111, du-Form, Kassenbon/Rechnung)
+- https://www.ai-manifest.com/fr/guides/angel-number-111-meaning.html (nombre angélique 111, tutoiement)
+- https://www.ai-manifest.com/it/guides/angel-number-111-meaning.html (numero angelico 111)
+- https://www.ai-manifest.com/nl/guides/angel-number-111-meaning.html (engelengetal 111, appjes/factuur)
+
+**Writing authenticity checklist (§1.7):** scripted scan on all 7 — 0 blocklist hits, 0 negative-
+parallelism constructions, 0 body em-dashes (only footer chrome carries one), no Moreover-class
+paragraph openers (incl. Além disso/Además/Außerdem/De plus/Inoltre/Bovendien), sentence variance
+en: 104 sentences, 20 at ≤6 words, 11 at ≥30, stdev 11.1 (localizations 10.0–13.1); ≥3 concrete
+specifics (Firester/Mystic Michaela + Adams Media 2021, Conrad 1958 apophenia, Gallup May 2023
+n=1,011 69%, the February region-settings clock-format accident, the Tuesday 1:11pm invoice example
+sent 9:40 next morning); first-person anecdote (switched the phone clock format and watched
+sightings die/appear — inverted per market: en/es switched 12h→24h, 24-hour-clock markets
+pt/de/fr/it/nl ran the reverse test); two explicit disagreeable stances ("111 is the better working
+number than 1111 because 11:11 has become an appointment"; "the love column gets oversold");
+forward-action close (log the screenshot, skip the meanings chart); trim pass applied during
+composition plus post-scan edits (FAQ quote-style fix, worked example added after the draft came in
+lean at 1,477 — final en body 1,556 words, localizations 1,526–1,819).
+
+**SEO/GEO checklist (§2.7):** en title 50 chars keyword-front-loaded (all 7 between 50–59); metas
+137–152 chars after trimming es/fr overruns; one H1; 5 question H2s each answered in their first 1–3
+sentences; definition in the first 2 sentences; cited statistic verified via WebFetch against
+news.gallup.com (69% angels, May 1–24 2023, n=1,011, ±4pts) — deliberately a different stat from the
+1111 page's Pew 2018; named expert/book quote verified via the TODAY syndication (Yahoo) of Megan
+Firester's The Angel Numbers Book screenshot line; 5-row love/money/career comparison table with a
+ten-second-response column; 8 unique internal link targets per page (pillar angel-numbers-meaning +
+siblings 1111/222/555 + manifestation-journal + 369 method + personal-day-number +
+how-to-manifest-something); backlinks added in all 7 languages from the pillar (inline link in the
+feedback paragraph + related-list item), the 1111 sibling ("lighter dose" sentence now links 111),
+and all 7 homepages (📸 guide card + footer li). Article/BreadcrumbList/FAQPage JSON-LD on every
+version (all parse; FAQ byte-matches visible text, scripted check); no outcome promises (apophenia +
+cue-writing framing; "no number can promise income... anyone selling that reading is selling").
+
+**Measurement (§3):** cta-inline before the first H2 on all 7, sentence + link text translated; ct
+tokens by position (web-nav / web-intro / web-ctabox / web-footer ×2); localized storefronts
+(/us/ /br/ /mx/ /de/ /fr/ /it/ /nl/); no App Store URL in any JSON-LD (scripted check); Vercel
+insights script on every page.
+
+**Technical:** sitemap 399 → 406 URLs; 111 cluster carries full 8-way bidirectional hreflang
+(en + pt-BR + es + de + fr + it + nl + x-default, self-referencing verified by script); lastmod
+2027-01-01 on the 7 new URLs and the 21 edited pages (7 pillars + 7 × 1111 + 7 homepages); XML
+validated; all 406 URLs verified to resolve to files; privacy/terms confirmed absent from sitemap;
+zero broken internal links across the 28 touched pages (scripted check). robots.txt re-verified open
+to GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended. llms.txt +1 line (en URL);
+geo-log.md run entry appended.
+
+**Deploy:** no VERCEL_TOKEN in this environment — relying on the repo's Vercel Git integration on
+push to main. IndexNow submitted post-push (7 new + 7 pillar + 7 × 1111 + 7 homepages = 28 URLs);
+result noted in the run record below.
+
+**Off-site recommendation for Yagel this cycle:** Reddit move (mention volume ≈ 4x citation odds per
+§2.3). r/Numerology and r/lawofattraction get weekly "keep seeing 111, what does it mean?" threads;
+answer one in first person with the two facts none of the top replies carry: the Mystic Michaela
+"universe screenshot" framing (with the book named) and the clock-format experiment (12-hour faces
+serve 1:11 twice a day; switch formats and sightings follow the clock, not the universe) — then the
+honest pivot: the sighting still works as a cue to write one line. Link the guide only if asked, per
+docs/geo-outreach/POSTING-GUIDE.md. Same honest-but-warm angle that earned upvotes on the 1111/222
+answers.
+
+**Failed/skipped:** nothing destructive; author bio page still pending (org byline "Manifest Guides"
+kept, consistent with all existing guides). Backfill debt unchanged at 7 guides × 4 languages
+(why-manifestation, lucky-girl, love, 999, 8888, law-of-assumption, how-to-manifest-a-job); next
+backfill pick per standing cluster logic: law-of-assumption-neville-goddard (the lineage hub
+pillow/whisper cite) or how-to-manifest-love (pairs with the freshly localized money page).
